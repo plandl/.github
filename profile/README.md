@@ -18,7 +18,7 @@
 - **Give it to your coding agent:** `npx skills add plandl/plandl`
 - **Connect Claude, ChatGPT or another assistant:** the MCP server is `https://plandl.com/mcp`.
 
-PlanDL 1.0 comes out on 31 December 2026.
+PlanDL 1.0 is out since 31 December 2026: a plan that works in it [keeps working](https://plandl.org/docs/compatibility/) in every 1.x version.
 
 ## Repositories
 
